@@ -20,7 +20,7 @@ public class vetor {
 
         System.out.println("Digite seu nome novamente");
         nome = scanner.nextLine();
-        InverterString(nome);
+        inverterNome(nome);
 
 
     }
@@ -92,14 +92,16 @@ public class vetor {
 
     }
 
-    public static void InverterString(String palavra){
-        String palavraContrario = "";
-        for (int i = 0; i < palavra.length(); i++){
-            String letra = String.valueOf(palavra.charAt(palavra.length() - 1 - i)).toLowerCase();
-            palavraContrario = palavraContrario + letra;
+    public static void inverterNome(String nome) {
+        char[] letras = nome.toCharArray();
+
+        for (int i = 0; i < letras.length / 2; i++) {
+            char aux = letras[i];
+            letras[i] = letras[letras.length - 1 - i];
+            letras[letras.length - 1 - i] = aux;
         }
 
-        System.out.println(palavraContrario);
+        System.out.println(new String(letras));
     }
 
 
