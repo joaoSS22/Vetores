@@ -14,6 +14,10 @@ public class vetor {
         String nome = scanner.nextLine();
         Vogais(nome);
 
+        numeros = CriarVetor(scanner);
+        MultiplicarVetor(numeros);
+        imprimirLista(numeros);
+
 
     }
 
@@ -70,6 +74,18 @@ public class vetor {
             }
         }
         System.out.println("Seu nome tem " + numeroDeVoagais + " vogais");
+    }
+
+    public static void MultiplicarVetor(int[] vetor){
+        for (int i = 0; i < vetor.length; i++){
+            if (vetor[i] % 2 == 0){
+                vetor[i] = vetor[i]*2;
+            }else {
+                vetor[i] = (int)Math.pow(vetor[i] , 2);
+            }
+;
+        }
+
     }
 
 
