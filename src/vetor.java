@@ -1,3 +1,4 @@
+import java.util.Locale;
 import java.util.Scanner;
 
 public class vetor {
@@ -23,6 +24,7 @@ public class vetor {
         imprimirLista(numeros);
 
         System.out.println("Digite seu nome");
+        scanner.nextLine();
         String nome = scanner.nextLine();
         Vogais(nome);
 
@@ -51,12 +53,19 @@ public class vetor {
         }
     }
 
-    public static void Vogais(char[] vogais){
+    public static void Vogais(String ContadorDeVogais){
         int numeroDeVoagais = 0;
+        String vogais = "aeiou";
 
-        for (int i = 0; i < vogais.length; i++){
-            System.out.println(vogais[i]);
+        for (int i = 0; i < ContadorDeVogais.length(); i++){
 
+            String letra = String.valueOf(ContadorDeVogais.charAt(i)).toLowerCase();
+            if (vogais.contains(letra)){
+                numeroDeVoagais++;
+            }
         }
+        System.out.println("Seu nome tem " + numeroDeVoagais + " vogais");
+    }
+
 
 }
