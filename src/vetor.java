@@ -18,6 +18,10 @@ public class vetor {
         MultiplicarVetor(numeros);
         imprimirLista(numeros);
 
+        System.out.println("Digite seu nome novamente");
+        nome = scanner.nextLine();
+        InverterString(nome);
+
 
     }
 
@@ -86,6 +90,16 @@ public class vetor {
 ;
         }
 
+    }
+
+    public static void InverterString(String palavra){
+        String palavraContrario = "";
+        for (int i = 0; i < palavra.length(); i++){
+            String letra = String.valueOf(palavra.charAt(palavra.length() - 1 - i)).toLowerCase();
+            palavraContrario = palavraContrario + letra;
+        }
+
+        System.out.println(palavraContrario);
     }
 
 
