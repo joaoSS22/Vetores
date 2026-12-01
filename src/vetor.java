@@ -1,4 +1,3 @@
-import java.util.Locale;
 import java.util.Scanner;
 
 public class vetor {
@@ -6,6 +5,20 @@ public class vetor {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+        int[] numeros;
+        numeros = CriarVetor(scanner);
+        ordenador(numeros);
+        imprimirLista(numeros);
+
+        System.out.println("Digite seu nome");
+        String nome = scanner.nextLine();
+        Vogais(nome);
+
+
+    }
+
+    public static int[] CriarVetor(Scanner scanner){
+
 
         System.out.println("Por favor digite o tamanho da sua lista");
         int TamanhoDoVetor = scanner.nextInt();
@@ -16,18 +29,10 @@ public class vetor {
 
         for (int i = 0; i < TamanhoDoVetor; i++){
             System.out.println("Por favor digite o numero de posição " + (i) + " da sua lista");
-            numeros [i] = scanner.nextInt();
+            numeros [i] = scanner.nextInt();}
 
-        }
-
-        ordenador(numeros);
-        imprimirLista(numeros);
-
-        System.out.println("Digite seu nome");
         scanner.nextLine();
-        String nome = scanner.nextLine();
-        Vogais(nome);
-
+        return numeros;
 
     }
 
